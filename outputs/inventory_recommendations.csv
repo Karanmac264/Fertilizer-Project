@@ -1,0 +1,15 @@
+Product_Name,Product_Type,Current_Stock,Avg_Monthly_Demand_Last2Yrs,Months_of_Stock_Cover,Status,Suggested_Reorder_Qty
+MOP (Muriate of Potash),Fertilizer,78,131.0,0.6,UNDERSTOCKED — reorder soon,184.0
+Chlorpyrifos 20% EC,Pesticide,35,39.8,0.88,UNDERSTOCKED — reorder soon,45.0
+Emamectin Benzoate 5% SG,Pesticide,26,29.5,0.88,UNDERSTOCKED — reorder soon,33.0
+NPK 12:32:16,Fertilizer,138,154.1,0.9,UNDERSTOCKED — reorder soon,170.0
+Single Super Phosphate (SSP),Fertilizer,184,205.3,0.9,UNDERSTOCKED — reorder soon,227.0
+Mancozeb 75% WP (Fungicide),Pesticide,80,53.8,1.49,HEALTHY,28.0
+Urea,Fertilizer,426,284.2,1.5,HEALTHY,142.0
+DAP (Di-Ammonium Phosphate),Fertilizer,605,403.3,1.5,HEALTHY,202.0
+Zinc Sulphate,Fertilizer,146,97.4,1.5,HEALTHY,49.0
+Vermicompost,Fertilizer,256,171.2,1.5,HEALTHY,86.0
+Glyphosate 41% SL,Pesticide,75,34.5,2.17,HEALTHY,0.0
+Imidacloprid 17.8% SL,Pesticide,124,56.5,2.19,HEALTHY,0.0
+Profenofos 50% EC,Pesticide,143,31.8,4.5,OVERSTOCKED — reduce next order,0.0
+Carbendazim 50% WP,Pesticide,273,60.7,4.5,OVERSTOCKED — reduce next order,0.0
